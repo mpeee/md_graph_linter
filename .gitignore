@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.md_graph_index.json
+.md_graph_config.json
+*.bak
